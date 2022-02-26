@@ -4,14 +4,7 @@
 
 * Build
 
- 1. `iotai_container_env/infer $`
-
-```
-docker-compose build
-```
-
- 2. `iotai_container_env/train $`
-Training docker image adds training and development tools to inference container. 
+ 1. `iotai_container_env/ $`
 
 ```
 docker-compose build
@@ -19,6 +12,10 @@ docker-compose build
 
 
 * Run
+
+`docker-compose up -d train`
+`docker-compose up -d infer`
+
 ~/.bashrc or ~/.alias
 
 ```
